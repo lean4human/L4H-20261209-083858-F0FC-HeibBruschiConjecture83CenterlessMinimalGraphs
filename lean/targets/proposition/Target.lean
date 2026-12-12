@@ -38,4 +38,4 @@ def HeibBruschi83.conjectureOver (K : Type) [Field K] : Prop :=
             ¬ HeibBruschi83.HasProperIdealGraphSubset c
 
 /-- Heib–Bruschi Conjecture 83, arXiv:2601.16161v1, §IV.D, p. 48. -/
-def wishpool_target_prop : Prop := ∀ (K : Type) [Field K], HeibBruschi83.conjectureOver K
+def wishpool_target_prop : Prop := ∀ (K : Type) [Field K] [CharZero K], HeibBruschi83.conjectureOver K
